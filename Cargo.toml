@@ -1,0 +1,11 @@
+[package]
+name = "portfolio"
+edition = "2024"
+
+[dependencies]
+yew = { version = "0.21.0", features = ["csr"] }
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+unwrap_used = "deny"

@@ -1,0 +1,18 @@
+:root {
+    --font: monospace;
+
+    --bg-dark: hsl(0 0 5);
+    --elevated-one: hsl(0 0 10);
+    --elevated-two: hsl(0 0 15);
+    --border: hsl(0 0 20);
+    --primary: hsl(20 96 70);
+    --primary-muted: hsl(20, 50, 50);
+}
+
+* {
+    font-family: var(--font);
+}
+
+html, body, .content {
+    background-color: var(--bg-dark);
+}
